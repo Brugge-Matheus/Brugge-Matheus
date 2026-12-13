@@ -24,7 +24,7 @@
   Blog:    bruggeongrails.com
   ```
 
-  I build full stack web applications. I've been writing Rails and Laravel long enough to have opinions about both. I'm learning Go because I got tired of pretending interpreted languages
+  I build full stack web applications. I've been writing Rails and Laravel long enough to have opinions about both. I'm learning Go and C because I got tired of pretending interpreted languages
   solve every problem.
 
   I care about code that's maintainable six months later, systems that don't fall apart under load, and not rewriting the same app every time a new framework trends on X.
