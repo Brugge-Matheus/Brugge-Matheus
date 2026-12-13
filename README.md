@@ -19,7 +19,7 @@
 
   Name:    Matheus Brugge Milczwski
   Focus:   Web applications that actually work in production
-  Stack:   Ruby on Rails, Laravel, Go, PostgreSQL
+  Stack:   Ruby on Rails, Laravel, Go, C, PostgreSQL
   Based:   Brazil
   Blog:    bruggeongrails.com
   ```
