@@ -87,7 +87,7 @@
 
   <br>
 
-  <img src="https://streak-stats.demolab.com?user=Brugge-Matheus&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=Brugge-Matheus&theme=tokyonight&hide_border=true&exclude_days=Sun,Sat"/>
 
   </div>
 
